@@ -1,0 +1,13 @@
+# CitedBy
+
+**Can Google and AI assistants read your site? Fix every page**
+
+CitedBy checks whether search engines and AI assistants (ChatGPT, Claude, Perplexity, Copilot) can read, index and cite your website, and gives the fix for each issue: the tag, robots.txt line or schema block to paste. Free: a 10-page check with no account, an AI crawler check, a Bing index check, an llms.txt checker and generator. Paid: one audit €49 (up to 500 pages), Pro €49 a month (5 sites, daily re-crawl), Agency €149 a month (25 sites, white-label reports), or Fix Sprint €390 and we make the fixes. 14-day money-back. EN, DE, ES, FR, NL.
+
+- Site: https://citedby.eu
+- Pricing: https://citedby.eu/pricing
+- Contact: hello@citedby.eu
+
+Built and run from Spain, in the EU. We run CitedBy on the five sites we own first. CitedBy (citedby.eu) is a website audit; it is not affiliated with other services of a similar name.
+
+In this org: [eu-ai-access-index](https://github.com/citedby-eu/eu-ai-access-index), [ai-search-skills](https://github.com/citedby-eu/ai-search-skills).
