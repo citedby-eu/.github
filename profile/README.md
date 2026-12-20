@@ -7,6 +7,7 @@ CitedBy checks whether search engines and AI assistants (ChatGPT, Claude, Perple
 - Site: https://citedby.eu
 - Free AI crawler check: https://citedby.eu/tools/ai-crawler-check?utm_source=github&utm_medium=referral&utm_campaign=hero_links_202612&utm_content=gh_org_profile
 - Pricing: https://citedby.eu/pricing
+- Partner programme: 30% of what each client you send pays, excl. VAT, 12 months on plans: https://citedby.eu/partners?utm_source=github&utm_medium=directory&utm_campaign=partners_202612&utm_content=res17187_01
 - Contact: hello@citedby.eu
 
 Built and run from Spain, in the EU. We run CitedBy on the five sites we own first. CitedBy (citedby.eu) is a website audit; it is not affiliated with other services of a similar name.
